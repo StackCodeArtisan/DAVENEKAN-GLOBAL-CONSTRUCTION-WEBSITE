@@ -62,21 +62,82 @@ export interface ProcessStep {
   deliverable: string;
 }
 
+export interface CeoBiographySection {
+  id: string;
+  number: string;
+  heading: string;
+  paragraphsBeforeList?: readonly string[];
+  bulletItems?: readonly string[];
+  paragraphsAfterList?: readonly string[];
+}
+
 export const COMPANY_INFO = {
   legalName: "DAVE NEKAN GLOBAL CONSTRUCTION NIGERIA LIMITED",
   shortName: "Dave Nekan Global",
   rcNumber: "RC: 9694392",
   ceo: {
-    name: "PRINCE ADENEKAN DAVID GBADEBOWALE",
-    displayName: "Prince Adenekan David Gbadebowale",
+    name: "PRINCE DAVID GBADEBOWALE ADENEKAN",
+    displayName: "Prince David Gbadebowale Adenekan",
     title: "Founder & Chief Executive Officer",
     portrait: "/images/ceo-portrait.jpg",
-    quoteLead:
-      "Every structure we raise is a permanent promise of safety, precision, and enduring value.",
-    paragraphs: [
-      "At Dave Nekan Global Construction Nigeria Limited, we believe world-class engineering is built on two immovable pillars: technical integrity and unwavering accountability to our clients. From the earliest architectural blueprint to the final structural finishing, our teams execute every phase with rigorous code compliance and measurable quality control.",
-      "Across Lagos, Abeokuta, Ijebu, and beyond, we partner with private developers, commercial enterprises, and institutions who demand durability without budget surprises. By combining certified civil and structural engineering expertise with disciplined, budget-focused project management, we deliver resilient infrastructure and landmark buildings engineered to serve generations.",
+    biographyTitle: "Biography of Prince David Gbadebowale Adenekan",
+    overview:
+      "Prince David Gbadebowale Adenekan is a professional, entrepreneur and business leader with interests and experience in construction, building contracting, property management, general supply and commercial enterprise. He is a dedicated individual whose professional journey reflects commitment to excellence, leadership, entrepreneurship and the development of sustainable business solutions.",
+    milestones: [
+      { label: "Enterprise Established", value: "2006" },
+      { label: "Formally Registered", value: "2019" },
+      { label: "Corporate RC", value: "9694392" },
     ],
+    biographySections: [
+      {
+        id: "professional-background",
+        number: "01",
+        heading: "Professional Background and Entrepreneurship",
+        paragraphsBeforeList: [
+          "A significant part of his professional journey is associated with Dave Nekan Global Enterprise, an indigenous business enterprise established in 2006 and formally registered in 2019.",
+          "The company was established by Prince David Gbadebowale Adenekan, as identified in its corporate profile, and operates across several areas of business, including:",
+        ],
+        bulletItems: [
+          "Building contracting and construction services.",
+          "Land and property management.",
+          "General supply.",
+          "General merchandise.",
+          "Civil works and building solutions.",
+          "Project management and construction consultancy.",
+        ],
+        paragraphsAfterList: [
+          "Through the enterprise, he has developed experience in coordinating construction projects of different sizes, including small, medium and large-scale projects. The company's operations also cover industrial and commercial construction, specialist trade coordination, engineering solutions and design input.",
+        ],
+      },
+      {
+        id: "business-philosophy",
+        number: "02",
+        heading: "Business Philosophy and Corporate Vision",
+        paragraphsBeforeList: [
+          "Dave Nekan Global Enterprise is committed to providing value-added construction services through successful partnerships with clients. Its philosophy is built around professionalism, effective communication, quality service delivery and the establishment of lasting relationships.",
+          "The company's objective is to provide clients with an assured and satisfactory experience through proper planning, effective project coordination and the successful execution of projects.",
+          "Its growth and development reflect an entrepreneurial commitment to identifying opportunities, building lasting business relationships and delivering practical solutions to clients.",
+        ],
+      },
+      {
+        id: "educational-background",
+        number: "03",
+        heading: "Educational and Academic Background",
+        paragraphsBeforeList: [
+          "His educational qualifications, academic development and areas of specialization further complement his professional journey. His academic background and research interests demonstrate his commitment to knowledge, professional development and continuous improvement.",
+        ],
+      },
+      {
+        id: "personal-outlook",
+        number: "04",
+        heading: "Personal and Professional Outlook",
+        paragraphsBeforeList: [
+          "Prince David Gbadebowale Adenekan represents the values of hard work, perseverance, innovation and purposeful leadership. His involvement in business and enterprise development reflects an ambition to contribute meaningfully to society through professional services, entrepreneurship and sustainable development.",
+          "He continues to value integrity, excellence, commitment and the creation of opportunities that contribute to individual and community advancement.",
+          "Prince David Gbadebowale Adenekan remains committed to professional excellence, business growth and the pursuit of meaningful achievements.",
+        ],
+      },
+    ] satisfies readonly CeoBiographySection[],
   },
   logo: "/images/company-logo.jpg",
   taglines: {
